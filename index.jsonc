@@ -10,7 +10,7 @@
   "domain": [
     "MIDI 1.0 bytes, UMP MT0-MTF, M2-104-UM translation, BLE-MIDI framing",
     "Descriptive models: ports, devices, capabilities, events, diagnostics, MidiKey (channel, note), MidiNote (channel, note, velocity), ChannelVelocity (channel, velocity); MidiMessageCallback for receivers of message lists",
-    "Successor of gg_midi_vars (MidiNoteNumbers, MidiControllers)"
+    "Successor of gg_midi_vars (MidiNoteNumbers, MidiControllers); MidiControllerNames: short English and German names of the controllers 0-127"
   ],
   "interfaces": {
     "uses": {},
@@ -19,6 +19,8 @@
       "aud_midi_rtp": "MIDI 1.0 messages, MidiByteEncoder/Parser",
       "aud_midi_network": "messages, models",
       "aud_midi": "re-exports the whole API",
+      "aud_ui_kit": "MidiControllerNames.name for the MIDI controller lists",
+      "aud_motion_sensors": "MidiControllers, MidiControlChange",
       "aud_midi_state_matrix": "MidiMessage, MidiNoteOn, MidiNoteOff, MidiControlChange, MidiKey, MidiMessageCallback",
       "aud_midi_apple, aud_midi_android, aud_midi_windows, aud_midi_linux, aud_midi_web": "models, MidiPacket, Ump, MidiBytes"
     }

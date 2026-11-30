@@ -1,10 +1,15 @@
 # Changelog
 
-## Unreleased
+## 1.1.0 - 2026-11-30
+
+### Added
+
+- Add English and German names of the MIDI controllers
 
 ### Changed
 
 - Upgrade the SDK, the dependencies and the DNA
+- Document the controller names
 
 ## 1.0.0 - 2026-11-14
 
@@ -42,7 +47,6 @@
 - Upgrade the dependencies published since the first pass
 
 - Lift the lock file to the newest resolvable versions
-
 
 ## 0.2.0 - 2026-10-27
 

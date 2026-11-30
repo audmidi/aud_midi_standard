@@ -75,6 +75,16 @@ group 1: MidiBytes(90 3c 64)
 allNotesOff
 ```
 
+### Controller names
+
+`MidiControllerNames` holds short English and German names of the
+controllers 0 to 127:
+
+```dart
+print(MidiControllerNames.name(7)); // Volume
+print(MidiControllerNames.name(7, 'de')); // Lautstärke
+```
+
 ## Limitations
 
 The package covers the standards only: it opens no port, talks to no
