@@ -9,4 +9,4 @@
 // coverage:ignore-file
 
 /// The version of the `aud_midi_standard` package.
-const String audMidiStandardVersion = '1.0.0';
+const String audMidiStandardVersion = '1.1.0';
