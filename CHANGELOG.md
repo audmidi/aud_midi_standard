@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+### Added
+
+- Add English and German names of the MIDI controllers
+
+Add MidiControllerNames with the names of the controllers 0 to 127
+
 ### Changed
 
 - Upgrade the SDK, the dependencies and the DNA

@@ -21,6 +21,7 @@ export 'src/codec/ump_decoder.dart';
 export 'src/codec/ump_encoder.dart';
 export 'src/message/midi_message.dart';
 export 'src/message/midi_message_callback.dart';
+export 'src/midi1/midi_controller_names.dart';
 export 'src/midi1/midi_controllers.dart';
 export 'src/midi1/midi_general_midi.dart';
 export 'src/midi1/midi_manufacturer_ids.dart';
