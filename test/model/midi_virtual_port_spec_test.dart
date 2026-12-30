@@ -14,8 +14,8 @@ void main() {
     protocol: MidiProtocol.midi2,
     uniqueId: 4711,
     groups: const [0, 1],
-    manufacturer: 'Audanika',
-    model: 'SoundPrism',
+    manufacturer: 'Example Audio',
+    model: 'Synth One',
   );
 
   const specJson = {
@@ -24,8 +24,8 @@ void main() {
     'protocol': 'midi2',
     'uniqueId': 4711,
     'groups': [0, 1],
-    'manufacturer': 'Audanika',
-    'model': 'SoundPrism',
+    'manufacturer': 'Example Audio',
+    'model': 'Synth One',
   };
 
   final other = MidiVirtualPortSpec(
@@ -179,7 +179,7 @@ void main() {
           spec.toString(),
           "MidiVirtualPortSpec(name: 'My Synth', direction: input, "
           'protocol: midi2, uniqueId: 4711, groups: [0, 1], '
-          "manufacturer: 'Audanika', model: 'SoundPrism')",
+          "manufacturer: 'Example Audio', model: 'Synth One')",
         );
       });
     });

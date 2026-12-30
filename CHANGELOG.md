@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.1 - 2026-12-30
+
+### Changed
+
+- Bring the index up to date
+
 ## 1.1.0 - 2026-11-30
 
 ### Added
